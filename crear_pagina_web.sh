@@ -1,6 +1,7 @@
 #!/bin/bash
 
-COLOR="lightblue"
+FICHERO="$(dirname "$0")/color.txt"
+COLOR=$(head -n 1 "$FICHERO" | tr -d '[:space:]')
 DIR="$(dirname "$0")/web"
 
 cat >"$DIR/index.html" <<EOF
